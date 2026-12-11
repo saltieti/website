@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navigation Bar</title>
+  <style>
+    /* Reset default browser spacing */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+    font-family: Rainwashed;
+    }
+
+    /* Navigation bar container */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #65524d;
+      padding: 1rem 2rem;
+    }
+
+    /* Logo / Brand Name */
+    .logo {
+      color: #ffffff;
+      font-size: 1.5rem;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    /* Navigation links list */
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    /* Individual links */
+    .nav-links a {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #38bdf8;
+    }
+
+    /* Responsive layout for smaller screens */
+    @media (max-width: 600px) {
+      .navbar {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="#home" class="logo">A Website</a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <!-- Add more options below as needed -->
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+</body>
+</html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>index.html</title>
+<link href="woao.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+	<center>
+	<h1>A Website</h1>
+		<img src="https://lmdesignstore.com/cdn/shop/files/62_7f0200eb-a54c-4086-bb96-518c66f2f6bc.jpg?v=1794006545&width=3840">
+		</center>
+</body>
+</html>
