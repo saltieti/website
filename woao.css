@@ -1,0 +1,11 @@
+@charset "utf-8";
+body {
+	background-color: antiquewhite;
+}
+img {
+	width: 240px;
+}
+h1 {
+    color: #65524D;
+    font-family: Vivaldi;
+}
